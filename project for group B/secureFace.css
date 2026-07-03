@@ -1,0 +1,87 @@
+/* Login Page */
+
+.login-container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#0d47a1;
+
+}
+
+.login-box{
+
+    width:350px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+.login-box h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+}
+
+.login-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:#00c853;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+}
+
+.login-box button:hover{
+
+    background:#00a844;
+
+}
+
+#message{
+
+    margin-top:15px;
+
+    text-align:center;
+
+    font-weight:bold;
+
+}

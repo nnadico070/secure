@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Face Verification</title>
+
+<link rel="stylesheet" href="faceID.css">
+</head>
+<body>
+
+<div class="verify-container">
+
+<div class="verify-box">
+
+<h1>Face Verification</h1>
+
+<p>Take a snapshot or upload an image to verify your identity.</p>
+
+<!-- CAMERA -->
+<video id="video" autoplay playsinline></video>
+
+<!-- SNAP + CONTROLS -->
+<div class="btn-group">
+
+<button id="snapBtn">Snap Photo</button>
+
+<button id="deleteBtn">Delete</button>
+
+<label class="upload-btn">
+Upload Image
+<input type="file" id="uploadInput" accept="image/*" hidden>
+</label>
+
+</div>
+
+<!-- PREVIEW -->
+<img id="preview" alt="Preview Image">
+
+<!-- VERIFY -->
+<button id="verifyBtn">Verify Face</button>
+
+<p id="status"></p>
+
+</div>
+
+</div>
+
+<script src="faceID.js"></script>
+
+</body>
+</html>

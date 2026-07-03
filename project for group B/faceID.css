@@ -1,0 +1,64 @@
+.verify-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#0d47a1;
+}
+
+.verify-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    width:500px;
+}
+
+video{
+    width:100%;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+#verifyBtn{
+    padding:12px 25px;
+    border:none;
+    background:#00c853;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#status{
+    margin-top:20px;
+    font-weight:bold;
+}
+.btn-group{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:15px 0;
+    flex-wrap:wrap;
+}
+
+.btn-group button,
+.upload-btn{
+    padding:10px 15px;
+    border:none;
+    background:#00c853;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.upload-btn{
+    display:inline-block;
+}
+
+#preview{
+    width:100%;
+    margin-top:10px;
+    border-radius:10px;
+    display:none;
+}
